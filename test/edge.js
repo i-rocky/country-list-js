@@ -329,6 +329,17 @@ describe('Edge cases', () => {
         expect(country.findByName('मारत')).to.equal(undefined);
     });
 
+    it('finds a Bangladesh district by its portal spelling and its former one', () => {
+        for (const q of [
+            'সাতক্ষীরা', 'সাতক্ষিরা', 'লক্ষ্মীপুর', 'লক্ষীপুর', 'ঠাকুরগাঁও', 'ঠাকুরগাঁ',
+            'ব্রাহ্মণবাড়িয়া', 'ব্রাহ্মণবাড়ীয়া', 'চাঁপাইনবাবগঞ্জ', 'নওয়াবগঞ্জ',
+            'নেত্রকোণা', 'নেত্রকোনা',
+        ])
+            // keyboards also send ড় and য় as one code point each
+            for (const form of [q, q.replace(/\u09a1\u09bc/g, '\u09dc').replace(/\u09af\u09bc/g, '\u09df')])
+                expect(country.findByProvince(form).map(c => c.name), form).to.deep.equal(['Bangladesh']);
+    });
+
     it('an exact match still wins over a folded one', () => {
         // Kingston (exact) answers both holders; folding cannot add a third
         expect(country.findByCapital('Kingston').map(c => c.code.iso2).sort()).to.deep.equal(['JM', 'NF']);
