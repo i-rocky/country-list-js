@@ -279,7 +279,8 @@ const CHANGED = {
         'districts were still filed under Dhaka. Barisal and Chittagong ' +
         'divisions carry the spellings they were renamed to in 2018, and the ' +
         'districts renamed at the same time -- Bogra, Comilla, Jessore -- ' +
-        'answer to both.',
+        'answer to both. Five districts carry the Bangla spelling of their ' +
+        'own government portals, with the former spelling kept as an alias.',
 
     // Additive only: ISO 3166-2's English name added alongside the local one.
     BE: ENGLISH_ALIAS, BR: ENGLISH_ALIAS, CN: ENGLISH_ALIAS, DE: ENGLISH_ALIAS,
