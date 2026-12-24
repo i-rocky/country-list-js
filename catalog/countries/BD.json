@@ -87,11 +87,12 @@
       ]
     },
     {
-      "name": "ব্রাহ্মণবাড়ীয়া",
+      "name": "ব্রাহ্মণবাড়িয়া",
       "code": null,
       "region": "Chattogram",
       "alias": [
-        "Brahmanbaria"
+        "Brahmanbaria",
+        "ব্রাহ্মণবাড়ীয়া"
       ]
     },
     {
@@ -145,11 +146,12 @@
       ]
     },
     {
-      "name": "লক্ষীপুর",
+      "name": "লক্ষ্মীপুর",
       "code": null,
       "region": "Chattogram",
       "alias": [
-        "Lakshmipur"
+        "Lakshmipur",
+        "লক্ষীপুর"
       ]
     },
     {
@@ -270,7 +272,8 @@
       "region": "Mymensingh",
       "alias": [
         "Netrakona",
-        "Netrokona"
+        "Netrokona",
+        "নেত্রকোণা"
       ]
     },
     {
@@ -379,11 +382,12 @@
       ]
     },
     {
-      "name": "সাতক্ষিরা",
+      "name": "সাতক্ষীরা",
       "code": null,
       "region": "Khulna",
       "alias": [
-        "Satkhira"
+        "Satkhira",
+        "সাতক্ষিরা"
       ]
     },
     {
@@ -420,11 +424,12 @@
       ]
     },
     {
-      "name": "নওয়াবগঞ্জ",
+      "name": "চাঁপাইনবাবগঞ্জ",
       "code": null,
       "region": "Rajshahi",
       "alias": [
-        "Chapainawabganj"
+        "Chapainawabganj",
+        "নওয়াবগঞ্জ"
       ]
     },
     {
@@ -508,11 +513,12 @@
       ]
     },
     {
-      "name": "ঠাকুরগাঁ",
+      "name": "ঠাকুরগাঁও",
       "code": null,
       "region": "Rangpur",
       "alias": [
-        "Thakurgaon"
+        "Thakurgaon",
+        "ঠাকুরগাঁ"
       ]
     },
     {
